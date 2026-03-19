@@ -65,7 +65,7 @@ export default function App() {
 
   const showSidebar = useMemo(
     () => !!user && !location.pathname.startsWith("/login"),
-    [user, location]
+    [user, location],
   );
 
   // 👉 LAYOUT ESPECIAL PARA LOGIN

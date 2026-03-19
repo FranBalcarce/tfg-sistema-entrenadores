@@ -20,7 +20,7 @@ export const api = {
     async login(email, password) {
       // Buscar en coaches
       const rc = await fetch(
-        `${BASE}/coaches?email=${encodeURIComponent(email)}`
+        `${BASE}/coaches?email=${encodeURIComponent(email)}`,
       );
       const coaches = await ok(rc);
       if (coaches.length) {
@@ -32,7 +32,7 @@ export const api = {
 
       // Buscar en alumnos
       const ra = await fetch(
-        `${BASE}/alumnos?email=${encodeURIComponent(email)}`
+        `${BASE}/alumnos?email=${encodeURIComponent(email)}`,
       );
       const alumnos = await ok(ra);
       if (alumnos.length) {
@@ -140,8 +140,8 @@ export const api = {
     async listByAlumno(alumnoId) {
       const r = await fetch(
         `${BASE}/planes?alumnoId=${encodeURIComponent(
-          String(alumnoId)
-        )}&_sort=updatedAt&_order=desc`
+          String(alumnoId),
+        )}&_sort=updatedAt&_order=desc`,
       );
       return ok(r);
     },
@@ -184,8 +184,8 @@ export const api = {
     async listByAlumno(alumnoId) {
       const r = await fetch(
         `${BASE}/pagos?alumnoId=${encodeURIComponent(
-          String(alumnoId)
-        )}&_sort=fecha&_order=desc`
+          String(alumnoId),
+        )}&_sort=fecha&_order=desc`,
       );
       return ok(r);
     },
@@ -232,8 +232,8 @@ export const api = {
     async listByAlumno(alumnoId) {
       const r = await fetch(
         `${BASE}/progresos?alumnoId=${encodeURIComponent(
-          String(alumnoId)
-        )}&_sort=fecha&_order=desc`
+          String(alumnoId),
+        )}&_sort=fecha&_order=desc`,
       );
       return ok(r);
     },
@@ -273,8 +273,8 @@ export const api = {
     async listByAlumno(alumnoId) {
       const r = await fetch(
         `${BASE}/mensajes?alumnoId=${encodeURIComponent(
-          String(alumnoId)
-        )}&_sort=createdAt&_order=desc`
+          String(alumnoId),
+        )}&_sort=createdAt&_order=desc`,
       );
       return ok(r);
     },

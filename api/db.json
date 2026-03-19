@@ -17,6 +17,15 @@
       "role": "alumno",
       "coachId": 1,
       "createdAt": 1763231676607
+    },
+    {
+      "id": "ae90",
+      "name": "Francisco ",
+      "email": "franbalcarce21@gmail.com",
+      "password": "Wp7tMLYvJN",
+      "role": "alumno",
+      "coachId": 1,
+      "createdAt": 1772636733369
     }
   ],
   "rutinas": [
